@@ -1,0 +1,11 @@
+# preliminary
+
+Code from *Master Python*. In chapter folders each file name starts with its book page number; helper modules that other files import keep their own names.
+
+Run a file from this folder:  python3 FILE.py   (Windows: py FILE.py)
+Files that read data (CSV, JSON, HTML) expect it next to them: copy it out of data/ first.
+Error demos (marked *error demo*) are meant to fail; programs that ask for input wait for you to type.
+
+| Page | File | Notes |
+| --- | --- | --- |
+| 1 | `p001_your_journey.py` |  |

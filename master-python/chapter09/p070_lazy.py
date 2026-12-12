@@ -1,0 +1,7 @@
+import sys
+
+squares_list = [n * n for n in range(1_000_000)]
+squares_gen = (n * n for n in range(1_000_000))
+print(sys.getsizeof(squares_list), "bytes for the list")
+print(sys.getsizeof(squares_gen), "bytes for the generator")
+print(sum(n * n for n in range(1_000_000)))

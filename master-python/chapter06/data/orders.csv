@@ -1,0 +1,6 @@
+order_id,customer,city,amount,status
+101,Asha,Pune,2500,paid
+102,Ravi,Delhi,abc,paid
+103,Meera,Pune,1800,refunded
+104,John,Goa,3200,paid
+105,Anu,Pune,950,paid

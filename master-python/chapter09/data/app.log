@@ -1,0 +1,6 @@
+2026-12-01 INFO login user=asha
+2026-12-01 ERROR db timeout
+2026-12-02 INFO upload user=ravi
+2026-12-02 ERROR disk full
+2026-12-02 ERROR db timeout
+2026-12-03 WARN slow request
