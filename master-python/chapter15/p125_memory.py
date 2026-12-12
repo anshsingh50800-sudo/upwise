@@ -6,7 +6,6 @@ print(sys.getrefcount(a))       # a, b, c[0] + the argument
 
 class Node:
     other = None
-
 x, y = Node(), Node()
 x.other, y.other = y, x          # a cycle: counts never
 del x, y                         # reach 0 after del...

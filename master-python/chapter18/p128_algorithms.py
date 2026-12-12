@@ -1,8 +1,6 @@
 def linear_search(items, target):        # O(n)
-    for i, x in enumerate(items):
-        if x == target:
-            return i
-    return -1
+    return next((i for i, x in enumerate(items)
+                 if x == target), -1)
 def binary_search(items, target):        # O(log n), sorted
     lo, hi = 0, len(items) - 1
     while lo <= hi:                      # halve the range
@@ -15,13 +13,13 @@ def binary_search(items, target):        # O(log n), sorted
             hi = mid - 1
     return -1
 def bubble_sort(a):                      # O(n²)
-    a = a[:]
+    a = a[:]                             # sort a copy
     for end in range(len(a) - 1, 0, -1):
         for i in range(end):             # biggest bubbles up
             if a[i] > a[i + 1]:
                 a[i], a[i + 1] = a[i + 1], a[i]
     return a
-def selection_sort(a):                   # O(n²), few swaps
+def selection_sort(a):                   # O(n²)
     a = a[:]
     for i in range(len(a)):
         m = min(range(i, len(a)), key=a.__getitem__)
@@ -29,5 +27,5 @@ def selection_sort(a):                   # O(n²), few swaps
     return a
 data = [29, 3, 17, 8, 42, 11]
 s = bubble_sort(data)
-print(s, selection_sort(data) == sorted(data))
-print(linear_search(data, 42), binary_search(s, 42))
+assert selection_sort(data) == s   # both sorts agree
+print(s, linear_search(data, 42), binary_search(s, 42))
