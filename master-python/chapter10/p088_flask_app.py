@@ -1,7 +1,7 @@
 from flask import Flask, jsonify
 
 app = Flask(__name__)
-BOOKS = {1: "Master Python"}
+BOOKS = {1: "Python Mastery"}
 
 @app.get("/books/<int:book_id>")
 def get_book(book_id):

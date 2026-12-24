@@ -1,6 +1,6 @@
 # chapter17
 
-Code from *Master Python*. In chapter folders each file name starts with its book page number; helper modules that other files import keep their own names.
+Code from *The Complete Python Mastery*. In chapter folders each file name starts with its book page number; helper modules that other files import keep their own names.
 
 Run a file from this folder:  python3 FILE.py   (Windows: py FILE.py)
 Files that read data (CSV, JSON, HTML) expect it next to them: copy it out of data/ first.

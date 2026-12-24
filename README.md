@@ -4,4 +4,4 @@ Source code that accompanies Upwise books.
 
 | Book | Folder |
 | --- | --- |
-| Master Python — Zero to Advanced | [`master-python/`](master-python/) |
+| The Complete Python Mastery — Zero to Advanced | [`master-python/`](master-python/) |

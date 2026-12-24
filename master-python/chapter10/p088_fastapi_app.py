@@ -2,7 +2,7 @@ from fastapi import FastAPI, HTTPException
 from fastapi.testclient import TestClient
 
 app = FastAPI()
-BOOKS = {1: "Master Python"}
+BOOKS = {1: "Python Mastery"}
 
 @app.get("/books/{book_id}")
 def get_book(book_id: int):           # type hint = validation
